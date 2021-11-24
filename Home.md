@@ -23,6 +23,7 @@ The following steps were defined as needed in the inital discussions:
 #### 2.1 RTCP approaches 
 [RFC8888](https://datatracker.ietf.org/doc/rfc8888/) seems the right approach to send the congestion feedback information as RTCP. 
 #### 2.3 _Out-of-band_ notifications
+The alternative to notify both client and server applications using out-of-band approaches. This means  using neither RTP nor RTCP but application protocols to let the sender send that there is congestion in the network so it can act accordingly.
 
 ### 3. Using the congestion feedback to adjust the sending bitrate
 
