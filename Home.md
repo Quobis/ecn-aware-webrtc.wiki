@@ -26,7 +26,7 @@ The following steps were defined as needed in the inital discussions:
 
 ### 3. Using the congestion feedback to adjust the sending bitrate
 
-#### 3.1 Integration of congestion events in BWE algorithms.
+#### 3.1 Usage of congestion events in BWE algorithms.
 #### 3.2 Actions at application-level
 
 
