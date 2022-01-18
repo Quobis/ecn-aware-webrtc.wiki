@@ -28,6 +28,7 @@ The alternative to notify both client and server applications using out-of-band 
 ### 3. Using the congestion feedback to adjust the sending bitrate
 
 #### 3.1 Usage of congestion events in BWE algorithms.
+Since ECN marks can be considered as previous signal of queue congestion, it makes sense to consider the ECN marks as equivalent to packet losses in Band Width Estimation algorithms. Actually ECN is expected to be received when real congestion happen, packet losses can happen also due to connectivity problems in the air interface.
 #### 3.2 Actions at application-level
 
 
